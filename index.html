@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Track Work Hours, Tips & Earnings | Simple Shift & Tip Tracker</title>
+    <meta
+      name="description"
+      content="Track work hours, tips, and earnings. View weekly/monthly summaries, export reports, and stay organized with roles and workplaces."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <div class="logo" aria-hidden="true">⏱</div>
+          <div class="brand-text">
+            <div class="brand-title">Track Work Hours</div>
+            <div class="brand-subtitle">Tips & Earnings Tracker</div>
+          </div>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#how-to-use">How to use</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a class="nav-cta" href="#download">Get the app</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="badge">Built for hourly workers • servers • delivery • retail • gig workers</div>
+            <h1>
+              Track your shifts, tips, and earnings — <span class="accent">without spreadsheets</span>.
+            </h1>
+            <p class="lead">
+              Log hours in seconds, capture cash + card tips, track roles and workplaces, and
+              see weekly/monthly insights that help you understand what you earn.
+            </p>
+
+            <div class="hero-actions" id="download">
+              <a class="btn primary" href="#download-links">Download</a>
+              <a class="btn" href="#how-to-use">See how to use</a>
+            </div>
+
+            <div class="trust">
+              <div class="trust-item">
+                <div class="trust-num">Fast</div>
+                <div class="trust-text">Add a shift in under a minute</div>
+              </div>
+              <div class="trust-item">
+                <div class="trust-num">Clear</div>
+                <div class="trust-text">Weekly & monthly summaries</div>
+              </div>
+              <div class="trust-item">
+                <div class="trust-num">Organized</div>
+                <div class="trust-text">Workplaces & roles tracking</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="phone-frame">
+              <div class="phone-top"></div>
+              <div class="screen">
+                <div class="mock-header">
+                  <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                  <div class="mock-title">Today</div>
+                </div>
+
+                <div class="mock-card">
+                  <div class="mock-row">
+                    <div class="pill">Shift</div>
+                    <div class="pill alt">Tips</div>
+                    <div class="pill alt2">Total</div>
+                  </div>
+                  <div class="mock-metrics">
+                    <div>
+                      <div class="k">Hours</div>
+                      <div class="v">7h 30m</div>
+                    </div>
+                    <div>
+                      <div class="k">Tips</div>
+                      <div class="v">$185</div>
+                    </div>
+                    <div>
+                      <div class="k">Total</div>
+                      <div class="v">$312</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mock-list">
+                  <div class="mock-item">
+                    <div class="left">
+                      <div class="t">Don Giovanni • Server</div>
+                      <div class="s">6:00 PM – 1:30 AM</div>
+                    </div>
+                    <div class="right">
+                      <div class="amt">$312</div>
+                      <div class="sub">+ tips</div>
+                    </div>
+                  </div>
+
+                  <div class="mock-item">
+                    <div class="left">
+                      <div class="t">Basil Grill • Runner</div>
+                      <div class="s">11:00 AM – 4:00 PM</div>
+                    </div>
+                    <div class="right">
+                      <div class="amt">$198</div>
+                      <div class="sub">+ tips</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mock-footer">
+                  <div class="nav-dot active"></div>
+                  <div class="nav-dot"></div>
+                  <div class="nav-dot"></div>
+                  <div class="nav-dot"></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="caption">Replace this mock with real screenshots anytime.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOWNLOAD LINKS -->
+      <section class="section" id="download-links">
+        <div class="container">
+          <div class="card big center">
+            <h2>Get the app</h2>
+            <p class="muted">
+              Add your App Store / Google Play links here when ready.
+            </p>
+
+            <div class="download-row">
+              <a class="store" href="#" aria-disabled="true" title="Add your App Store link">
+                <div class="store-title">App Store</div>
+                <div class="store-sub">Coming soon</div>
+              </a>
+
+              <a class="store" href="#" aria-disabled="true" title="Add your Google Play link">
+                <div class="store-title">Google Play</div>
+                <div class="store-sub">Coming soon</div>
+              </a>
+
+              <a class="store alt" href="mailto:shivaprasadnyc@gmail.com?subject=App%20Question%20-%20Track%20Work%20Hours">
+                <div class="store-title">Email support</div>
+                <div class="store-sub">shivaprasadnyc@gmail.com</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <h2>Everything you need to track your work</h2>
+            <p class="muted">
+              Built for shift-based jobs: restaurants, delivery, retail, events, and gig work.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card feature">
+              <div class="icon">🕒</div>
+              <h3>Shift tracking</h3>
+              <p>
+                Log start/end time, breaks, and compute total hours. Edit past shifts anytime.
+              </p>
+              <ul>
+                <li>Manual entry or quick add</li>
+                <li>Breaks included</li>
+                <li>Day-by-day view</li>
+              </ul>
+            </article>
+
+            <article class="card feature">
+              <div class="icon">💵</div>
+              <h3>Tips & earnings</h3>
+              <p>
+                Track cash + card tips, hourly pay, and total earnings per shift.
+              </p>
+              <ul>
+                <li>Tip breakdown (cash/card)</li>
+                <li>Hourly wage + overtime (optional)</li>
+                <li>Net vs gross (optional)</li>
+              </ul>
+            </article>
+
+            <article class="card feature">
+              <div class="icon">🏢</div>
+              <h3>Workplaces & roles</h3>
+              <p>
+                Manage multiple jobs and roles (Server, Runner, Delivery, etc.). Keep pay rates separate.
+              </p>
+              <ul>
+                <li>Multiple workplaces</li>
+                <li>Multiple roles per workplace</li>
+                <li>Different pay rates</li>
+              </ul>
+            </article>
+
+            <article class="card feature">
+              <div class="icon">📈</div>
+              <h3>Weekly & monthly insights</h3>
+              <p>
+                See patterns: best day to work, average tips, total hours, and total earnings.
+              </p>
+              <ul>
+                <li>Weekly totals</li>
+                <li>Monthly summaries</li>
+                <li>Trends over time</li>
+              </ul>
+            </article>
+
+            <article class="card feature">
+              <div class="icon">🧾</div>
+              <h3>Export reports</h3>
+              <p>
+                Export your data for taxes, budgeting, or personal records (CSV/PDF if available).
+              </p>
+              <ul>
+                <li>Date range export</li>
+                <li>Filter by workplace</li>
+                <li>Share via email/files</li>
+              </ul>
+            </article>
+
+            <article class="card feature">
+              <div class="icon">🔒</div>
+              <h3>Privacy & security</h3>
+              <p>
+                Keep your work data private with device security options (PIN/lock if enabled).
+              </p>
+              <ul>
+                <li>PIN lock (optional)</li>
+                <li>Local-first approach (if applicable)</li>
+                <li>Support for data deletion requests</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section" id="how-it-works">
+        <div class="container">
+          <div class="section-head">
+            <h2>How it works</h2>
+            <p class="muted">
+              The app follows a simple flow: set up → add shifts → review summaries → export.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <div class="step">
+              <div class="num">1</div>
+              <div class="content">
+                <h3>Set up your workplace and role</h3>
+                <p>
+                  Add your job location (workplace) and the role you work (Server, Delivery, Runner, etc.).
+                  Save the default hourly rate if you want totals calculated automatically.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="num">2</div>
+              <div class="content">
+                <h3>Add shifts (fast)</h3>
+                <p>
+                  Log start/end time, breaks, tips, and any notes. Edit later if needed.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="num">3</div>
+              <div class="content">
+                <h3>Review weekly/monthly performance</h3>
+                <p>
+                  See totals for hours, tips, earnings, and your best-performing days and roles.
+                </p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="num">4</div>
+              <div class="content">
+                <h3>Export for budgeting or taxes</h3>
+                <p>
+                  Export your data by date range, workplace, or role. Save it as a record.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW TO USE -->
+      <section class="section" id="how-to-use">
+        <div class="container">
+          <div class="section-head">
+            <h2>How to use (step-by-step)</h2>
+            <p class="muted">
+              This section explains each major part of the app like a mini guide.
+            </p>
+          </div>
+
+          <div class="tabs">
+            <div class="tab-buttons" role="tablist" aria-label="How to use tabs">
+              <button class="tab-btn active" data-tab="setup" role="tab" aria-selected="true">Setup</button>
+              <button class="tab-btn" data-tab="addshift" role="tab" aria-selected="false">Add shift</button>
+              <button class="tab-btn" data-tab="history" role="tab" aria-selected="false">History</button>
+              <button class="tab-btn" data-tab="insights" role="tab" aria-selected="false">Insights</button>
+              <button class="tab-btn" data-tab="export" role="tab" aria-selected="false">Export</button>
+              <button class="tab-btn" data-tab="security" role="tab" aria-selected="false">Security</button>
+            </div>
+
+            <div class="tab-panels">
+              <div class="card tab-panel active" id="tab-setup" role="tabpanel">
+                <h3>Setup: workplaces & roles</h3>
+                <ol class="steps">
+                  <li>
+                    Go to <b>Workplaces</b> → tap <b>Add</b>.
+                    Enter workplace name (e.g., “Don Giovanni”), optional address, and default currency.
+                  </li>
+                  <li>
+                    Add a <b>Role</b> for that workplace (e.g., “Server” or “Delivery”).
+                    Set hourly rate and default break rules (optional).
+                  </li>
+                  <li>
+                    Choose a default workplace/role so new shifts are quicker to add.
+                  </li>
+                  <li>
+                    Tip: If you have multiple jobs, create each workplace separately so reports stay clean.
+                  </li>
+                </ol>
+              </div>
+
+              <div class="card tab-panel" id="tab-addshift" role="tabpanel">
+                <h3>Add shift: hours, breaks, tips</h3>
+                <ol class="steps">
+                  <li>
+                    Tap <b>Add Shift</b>.
+                    Select workplace + role (or keep default).
+                  </li>
+                  <li>
+                    Enter <b>Start</b> and <b>End</b> time. If you took breaks, add break minutes.
+                  </li>
+                  <li>
+                    Enter <b>Tips</b>: cash tips, card tips (optional), and any other earnings.
+                  </li>
+                  <li>
+                    Add notes (example: “busy dinner, private party”).
+                  </li>
+                  <li>
+                    Tap <b>Save</b>. Your totals are calculated automatically (if hourly rate is set).
+                  </li>
+                </ol>
+
+                <div class="hint">
+                  <b>Pro tip:</b> If a shift crosses midnight (10 PM–2 AM), keep the same date you started
+                  so weekly totals stay consistent.
+                </div>
+              </div>
+
+              <div class="card tab-panel" id="tab-history" role="tabpanel">
+                <h3>History: edit and review past shifts</h3>
+                <ol class="steps">
+                  <li>
+                    Open <b>History</b> to see a list of your shifts.
+                  </li>
+                  <li>
+                    Tap any shift to open details: hours, tips, totals, notes.
+                  </li>
+                  <li>
+                    Tap <b>Edit</b> to correct times, break minutes, or tip amounts.
+                  </li>
+                  <li>
+                    Filter by workplace or date range (if available) to find shifts quickly.
+                  </li>
+                </ol>
+              </div>
+
+              <div class="card tab-panel" id="tab-insights" role="tabpanel">
+                <h3>Insights: understand earnings trends</h3>
+                <ol class="steps">
+                  <li>
+                    Go to <b>Insights</b> (or Stats) to view totals for the week/month.
+                  </li>
+                  <li>
+                    Check <b>Total Hours</b>, <b>Total Tips</b>, and <b>Total Earnings</b>.
+                  </li>
+                  <li>
+                    Review averages: tips per hour, earnings per shift, best day of week.
+                  </li>
+                  <li>
+                    Compare roles/workplaces if you have more than one.
+                  </li>
+                </ol>
+
+                <div class="hint">
+                  <b>Use case:</b> If you’re choosing between shifts, look at tips/hour and total earnings trends.
+                </div>
+              </div>
+
+              <div class="card tab-panel" id="tab-export" role="tabpanel">
+                <h3>Export: share CSV/PDF reports</h3>
+                <ol class="steps">
+                  <li>
+                    Open <b>Export</b> (usually inside History/Settings).
+                  </li>
+                  <li>
+                    Choose a <b>Date range</b> (weekly/monthly/custom).
+                  </li>
+                  <li>
+                    Filter by <b>Workplace</b> or <b>Role</b> if you want separated reports.
+                  </li>
+                  <li>
+                    Export as <b>CSV</b> for spreadsheets or <b>PDF</b> for sharing (if available).
+                  </li>
+                  <li>
+                    Save to Files, Google Drive, email, or print.
+                  </li>
+                </ol>
+              </div>
+
+              <div class="card tab-panel" id="tab-security" role="tabpanel">
+                <h3>Security: PIN lock and privacy</h3>
+                <ol class="steps">
+                  <li>
+                    Go to <b>Settings</b> → <b>Security</b>.
+                  </li>
+                  <li>
+                    Turn on <b>PIN Lock</b> (optional).
+                  </li>
+                  <li>
+                    Use <b>Change PIN</b> to update it anytime.
+                  </li>
+                  <li>
+                    If you forget your PIN, email support and include device model + OS version.
+                  </li>
+                </ol>
+                <div class="hint">
+                  <b>Email:</b> shivaprasadnyc@gmail.com
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="section" id="pricing">
+        <div class="container">
+          <div class="section-head">
+            <h2>Pricing</h2>
+            <p class="muted">
+              Customize this section depending on your model (Free, Pro, Subscription, etc.).
+            </p>
+          </div>
+
+          <div class="pricing">
+            <div class="card price">
+              <h3>Free</h3>
+              <p class="big">$0</p>
+              <ul>
+                <li>Add shifts</li>
+                <li>Track tips</li>
+                <li>Basic weekly totals</li>
+              </ul>
+              <a class="btn" href="#download-links">Get started</a>
+            </div>
+
+            <div class="card price featured">
+              <div class="tag">Recommended</div>
+              <h3>Pro</h3>
+              <p class="big">$X.XX</p>
+              <ul>
+                <li>Advanced insights</li>
+                <li>Export reports</li>
+                <li>Multiple workplaces & roles</li>
+                <li>Backup / restore (if available)</li>
+              </ul>
+              <a class="btn primary" href="#download-links">Upgrade</a>
+            </div>
+
+            <div class="card price">
+              <h3>Team</h3>
+              <p class="big">Contact</p>
+              <ul>
+                <li>For small businesses</li>
+                <li>Custom reporting</li>
+                <li>Priority support</li>
+              </ul>
+              <a class="btn" href="mailto:shivaprasadnyc@gmail.com?subject=Team%20Pricing%20-%20Track%20Work%20Hours">Email us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2>FAQ</h2>
+            <p class="muted">Quick answers to common questions.</p>
+          </div>
+
+          <div class="card big">
+            <div class="faq-tools">
+              <input
+                id="faqSearch"
+                type="search"
+                placeholder="Search FAQ (e.g., export, tips, PIN, shift)…"
+                autocomplete="off"
+              />
+              <button class="btn" id="expandAllBtn" type="button">Expand all</button>
+              <button class="btn" id="collapseAllBtn" type="button">Collapse</button>
+            </div>
+
+            <div class="faq-list" id="faqList">
+              <details>
+                <summary>How do I add a shift quickly?</summary>
+                <p>Use Add Shift, keep a default workplace/role, and just enter start/end + tips.</p>
+              </details>
+
+              <details>
+                <summary>Can I track multiple jobs?</summary>
+                <p>Yes. Create a workplace for each job and add roles under each workplace.</p>
+              </details>
+
+              <details>
+                <summary>What if my shift crosses midnight?</summary>
+                <p>Log it as one shift. Keep the date you started so weekly totals make sense.</p>
+              </details>
+
+              <details>
+                <summary>How do exports work?</summary>
+                <p>Choose a date range, optionally filter by workplace, then export to CSV/PDF (if enabled).</p>
+              </details>
+
+              <details>
+                <summary>I forgot my PIN — what now?</summary>
+                <p>Email support with your device model and OS version: shivaprasadnyc@gmail.com</p>
+              </details>
+
+              <details>
+                <summary>How do I request data deletion?</summary>
+                <p>Email support with your request and any details needed to identify your data.</p>
+              </details>
+            </div>
+
+            <div class="center mt">
+              <a class="btn primary" href="mailto:shivaprasadnyc@gmail.com?subject=Support%20-%20Track%20Work%20Hours%20Tips%20Earnings">
+                Contact support
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div>
+            <div class="footer-title">Track Work Hours, Tips & Earnings</div>
+            <p class="muted">
+              A simple shift tracker designed for real work schedules.
+            </p>
+          </div>
+
+          <div>
+            <div class="footer-title">Links</div>
+            <a href="#features">Features</a><br />
+            <a href="#how-to-use">How to use</a><br />
+            <a href="#pricing">Pricing</a><br />
+            <a href="#faq">FAQ</a>
+          </div>
+
+          <div>
+            <div class="footer-title">Contact</div>
+            <a href="mailto:shivaprasadnyc@gmail.com">shivaprasadnyc@gmail.com</a><br />
+            <span class="muted" id="copyright"></span>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Back to top -->
+      <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
